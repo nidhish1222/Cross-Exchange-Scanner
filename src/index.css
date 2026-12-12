@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #0a0d12;
+    color: #e6edf3;
+    color-scheme: dark;
+  }
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek dark scrollbar for dense financial tables */
+.terminal-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.terminal-scroll::-webkit-scrollbar-track {
+  background: #0b0f16;
+}
+
+.terminal-scroll::-webkit-scrollbar-thumb {
+  background: #242d3d;
+  border-radius: 4px;
+}
+
+.terminal-scroll::-webkit-scrollbar-thumb:hover {
+  background: #364359;
+}
+
+@keyframes opp-row-flash {
+  0% {
+    background-color: rgba(52, 211, 153, 0.28);
+  }
+  100% {
+    background-color: rgba(16, 185, 129, 0.12);
+  }
+}
+
+.animate-opp-flash {
+  animation: opp-row-flash 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-opp-flash {
+    animation: none;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Options Cross Scanner",
+  "description": "Real-time cryptocurrency options cross-exchange arbitrage scanner comparing live Delta Exchange India and Bybit markets for BTC, ETH, and XAUT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
